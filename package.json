@@ -1,0 +1,15 @@
+{
+  "name": "sami-production-webhook-bridge",
+  "version": "2.0.0",
+  "description": "Webhook bridge for Sami Production — forwards e-commerce events to Discord",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
